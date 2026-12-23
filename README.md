@@ -1,6 +1,8 @@
-# DGS: Direction-Guided Scan for Solar Filament Segmentation
+# Spine-Supervised Direction-Guided Scanning for Instance Segmentation of Solar Filaments
 
-MIS583 深度學習 期末專題 第 11 組：林書瑀、陳俞妏
+MIS583 深度學習 期末專題 第 11 組（Group 11）
+
+林書瑀 M154020008、陳俞妏 M154020020
 
 ## 題目
 
