@@ -1,0 +1,8 @@
+# PyTorch 請依自己的 CUDA 版本安裝: https://pytorch.org/get-started/locally/
+torch>=2.1
+segmentation-models-pytorch>=0.3
+pycocotools>=2.0
+opencv-python-headless>=4.8
+numpy
+pandas
+kaggle
